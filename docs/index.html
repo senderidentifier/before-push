@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>before-push — nothing risky leaves your machine unnoticed</title>
+<meta name="description" content="A Claude Code skill that checks what is about to leave your machine and says ready or not ready.">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400..800&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="brand" href="#top"><img src="logo.svg" alt="" width="32" height="32">before-push</a>
+  <div>
+    <button class="lang" type="button" aria-label="Passer en français">FR</button>
+    <a class="small" href="#install" data-fr="Installer">Install</a>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <canvas id="aurora" aria-hidden="true"></canvas>
+  <h1 data-fr="Rien ne part sans passer la barrière.">Nothing ships without passing the gate.</h1>
+  <p class="lead" data-fr="before-push est un skill Claude Code. Demande « je peux push ? » et il inspecte tout ce qui va quitter ta machine.">before-push is a Claude Code skill. Ask “can I push?” and it inspects everything about to leave your machine.</p>
+  <a class="cta" href="#install"><span data-fr="Installer le skill">Install the skill</span></a>
+
+  <div class="stage" role="img" aria-label="Files travel toward a barrier of light: clean files pass, risky ones are stopped">
+    <canvas id="flow"></canvas>
+    <p class="count stopped"><b id="stopped">0</b> <span data-fr="bloqués">stopped</span></p>
+    <p class="count passed"><b id="passed">0</b> <span data-fr="passés">passed</span></p>
+  </div>
+</section>
+
+<div class="marquee" aria-hidden="true"><div id="marquee"></div></div>
+
+<section class="bento">
+  <h2 data-fr="Ce qu’il fait vraiment">What it actually does</h2>
+  <div class="grid">
+    <article class="card wide">
+      <div class="art history"><i></i><i class="leak"></i><i></i><i></i><span class="probe"></span></div>
+      <h3 data-fr="Il lit tout l’historique">It reads the whole history</h3>
+      <p data-fr="Une clé supprimée au commit suivant partirait quand même. Il la retrouve.">A key deleted in the next commit would still be pushed. It finds it.</p>
+    </article>
+    <article class="card">
+      <div class="art tests"><span></span><span></span><span></span><span class="fail"></span></div>
+      <h3 data-fr="Il lance tes tests">It runs your tests</h3>
+      <p data-fr="Ceux que ton projet déclare déjà.">The ones your project already declares.</p>
+    </article>
+    <article class="card">
+      <div class="art context"><code class="no">console.log(user)</code><code class="yes">console.log(total)</code></div>
+      <h3 data-fr="Il lit le contexte">It reads the context</h3>
+      <p data-fr="Un oubli est signalé, une sortie normale non.">A leftover is flagged, normal output is not.</p>
+    </article>
+    <article class="card wide">
+      <div class="art verdict"><span class="bad" data-fr="Pas prêt">Not ready</span><span class="good" data-fr="Prêt à pousser">Ready to push</span></div>
+      <h3 data-fr="Il répond clairement">It gives a clear answer</h3>
+      <p data-fr="Les fichiers et les lignes à corriger. Il ne modifie et ne pousse rien sans ta demande.">Files and lines to fix. It changes and pushes nothing unless you ask.</p>
+    </article>
+  </div>
+</section>
+
+<section class="install" id="install">
+  <div class="frame">
+    <img src="logo.svg" alt="" width="72" height="72">
+    <h2 data-fr="Installe-le en une minute">Install it in a minute</h2>
+    <p data-fr="Place le fichier dans ~/.claude/skills/before-push/, ouvre une nouvelle session et demande « je peux push ? ».">Put the file in ~/.claude/skills/before-push/, open a new session and ask “can I push?”.</p>
+    <a class="cta" href="SKILL.md" download><span data-fr="Télécharger SKILL.md">Download SKILL.md</span></a>
+  </div>
+</section>
+
+<section class="faq">
+  <h3 data-fr="Trouve-t-il plus que Claude seul ?">Does it find more than Claude alone?</h3>
+  <p data-fr="Pas sur notre test : un projet piégé, une exécution de chaque côté, les mêmes problèmes trouvés. Il sert à avoir toujours la même vérification et le même rapport.">Not in our test: one trapped project, one run each, the same problems found. It gives you the same check and report every time.</p>
+</section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
